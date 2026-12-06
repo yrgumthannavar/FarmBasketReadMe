@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+    <defs>
+        <!-- Clip path for the woven basket body -->
+        <clipPath id="basketClip">
+            <path d="M 272 528 H 752 L 716 692 C 708 732 674 760 634 760 H 390 C 350 760 316 732 308 692 Z" />
+        </clipPath>
+    </defs>
+
+    <rect width="1024" height="1024" fill="#158151" />
+
+    <!-- Basket Back Curved Arch Handle -->
+    <path d="M 356 492 C 356 320 668 320 668 492" fill="none" stroke="#F6E3BA" stroke-width="26" stroke-linecap="round" />
+
+    <!-- Basket Center Vertical Handle -->
+    <rect x="492" y="294" width="40" height="214" rx="20" fill="#FFF3D6" />
+
+    <!-- Carrot (Left) -->
+    <g transform="translate(362, 420) rotate(-24)">
+        <!-- Carrot Leaves -->
+        <path d="M 0 -46 C -14 -76 -26 -88 -20 -96 C -12 -102 -2 -82 0 -52 Z" fill="#4CAF50" />
+        <path d="M 0 -48 C 0 -84 -6 -104 4 -104 C 14 -104 8 -84 2 -48 Z" fill="#66BB6A" />
+        <path d="M 2 -46 C 14 -76 26 -88 20 -96 C 12 -102 2 -82 0 -52 Z" fill="#43A047" />
+        <!-- Carrot Body -->
+        <path d="M -26 -48 C -28 -64 28 -64 26 -48 L 8 56 C 4 68 -4 68 -8 56 Z" fill="#F37021" />
+        <!-- Carrot Ridges -->
+        <path d="M -14 -28 H 4 M -6 -8 H 14 M -10 12 H 4" stroke="#D35400" stroke-width="4" stroke-linecap="round" />
+    </g>
+
+    <!-- Red Apple (Center-Left) -->
+    <g transform="translate(442, 444)">
+        <!-- Apple Stem -->
+        <path d="M 0 -46 Q 4 -66 16 -72" fill="none" stroke="#6D4C41" stroke-width="7" stroke-linecap="round" />
+        <!-- Apple Leaf -->
+        <path d="M 4 -54 C 22 -72 48 -68 48 -50 C 48 -34 22 -36 4 -54 Z" fill="#4CAF50" />
+        <!-- Apple Body -->
+        <path d="M 0 -42 C -26 -54 -64 -38 -64 4 C -64 46 -32 68 0 58 C 32 68 64 46 64 4 C 64 -38 26 -54 0 -42 Z" fill="#E53935" />
+        <!-- Apple Shadow -->
+        <path d="M 26 -44 C 48 -36 64 -16 64 4 C 64 42 36 64 8 58 C 32 54 46 32 46 2 C 46 -22 36 -36 26 -44 Z" fill="#C62828" />
+        <!-- Glossy Highlight -->
+        <path d="M -42 -18 C -46 -4 -44 10 -38 18" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+        <circle cx="-32" cy="28" r="3.5" fill="#FFFFFF" />
+    </g>
+
+    <!-- Golden Wheat Stalk (Center-Right) -->
+    <g transform="translate(586, 404) rotate(30)">
+        <path d="M 0 -95 V 95" stroke="#E5A93B" stroke-width="6" stroke-linecap="round" />
+        <!-- Left Kernels -->
+        <ellipse cx="-14" cy="-65" rx="9" ry="18" transform="rotate(-32 -14 -65)" fill="#F5B942" />
+        <ellipse cx="-16" cy="-32" rx="10" ry="20" transform="rotate(-32 -16 -32)" fill="#F5B942" />
+        <ellipse cx="-16" cy="2" rx="10" ry="20" transform="rotate(-32 -16 2)" fill="#F5B942" />
+        <ellipse cx="-14" cy="36" rx="9" ry="18" transform="rotate(-32 -14 36)" fill="#F5B942" />
+        <!-- Right Kernels -->
+        <ellipse cx="14" cy="-65" rx="9" ry="18" transform="rotate(32 14 -65)" fill="#E5A93B" />
+        <ellipse cx="16" cy="-32" rx="10" ry="20" transform="rotate(32 16 -32)" fill="#E5A93B" />
+        <ellipse cx="16" cy="2" rx="10" ry="20" transform="rotate(32 16 2)" fill="#E5A93B" />
+        <ellipse cx="14" cy="36" rx="9" ry="18" transform="rotate(32 14 36)" fill="#E5A93B" />
+        <!-- Top Kernel -->
+        <ellipse cx="0" cy="-94" rx="8" ry="18" fill="#F5B942" />
+    </g>
+
+    <!-- Green Herb Leaf (Right) -->
+    <g transform="translate(658, 456) rotate(38)">
+        <path d="M 0 -48 C 34 -24 38 22 0 52 C -38 22 -34 -24 0 -48 Z" fill="#66BB6A" />
+        <path d="M 0 -48 C 34 -24 38 22 0 52 Z" fill="#4CAF50" />
+        <path d="M 0 -36 V 56" stroke="#2E7D32" stroke-width="5" stroke-linecap="round" />
+        <path d="M 0 -12 L 16 -24 M 0 8 L -18 -6 M 0 24 L 16 12" stroke="#2E7D32" stroke-width="4" stroke-linecap="round" />
+    </g>
+
+    <!-- Woven Basket Body -->
+    <g clip-path="url(#basketClip)">
+        <!-- Base Mortar/Shadow Fill -->
+        <rect x="260" y="520" width="504" height="250" fill="#D4A359" />
+
+        <!-- Woven Horizontal & Vertical Brick Pattern -->
+        <g fill="#FCE8BE">
+            <!-- Row 1 -->
+            <rect x="265" y="534" width="96" height="34" rx="6" />
+            <rect x="371" y="534" width="112" height="34" rx="6" />
+            <rect x="541" y="534" width="112" height="34" rx="6" />
+            <rect x="663" y="534" width="96" height="34" rx="6" />
+
+            <!-- Row 2 -->
+            <rect x="265" y="578" width="52" height="34" rx="6" />
+            <rect x="327" y="578" width="112" height="34" rx="6" />
+            <rect x="449" y="578" width="34" height="34" rx="6" />
+            <rect x="541" y="578" width="34" height="34" rx="6" />
+            <rect x="585" y="578" width="112" height="34" rx="6" />
+            <rect x="707" y="578" width="52" height="34" rx="6" />
+
+            <!-- Row 3 -->
+            <rect x="265" y="622" width="104" height="34" rx="6" />
+            <rect x="379" y="622" width="104" height="34" rx="6" />
+            <rect x="541" y="622" width="104" height="34" rx="6" />
+            <rect x="655" y="622" width="104" height="34" rx="6" />
+
+            <!-- Row 4 -->
+            <rect x="265" y="666" width="64" height="34" rx="6" />
+            <rect x="339" y="666" width="112" height="34" rx="6" />
+            <rect x="461" y="666" width="22" height="34" rx="6" />
+            <rect x="541" y="666" width="22" height="34" rx="6" />
+            <rect x="573" y="666" width="112" height="34" rx="6" />
+            <rect x="695" y="666" width="64" height="34" rx="6" />
+
+            <!-- Row 5 -->
+            <rect x="265" y="710" width="118" height="36" rx="6" />
+            <rect x="393" y="710" width="90" height="36" rx="6" />
+            <rect x="541" y="710" width="90" height="36" rx="6" />
+            <rect x="641" y="710" width="118" height="36" rx="6" />
+        </g>
+
+        <!-- Center Vertical Rib Accent -->
+        <rect x="493" y="534" width="38" height="212" rx="8" fill="#F5D38E" />
+
+        <!-- Subtle Rim & Side Shading -->
+        <rect x="260" y="526" width="504" height="12" fill="#B8863B" opacity="0.35" />
+        <path d="M 272 528 H 752 L 716 692 C 708 732 674 760 634 760 H 390 C 350 760 316 732 308 692 Z"
+            fill="none" stroke="#E5B96B" stroke-width="14" />
+    </g>
+
+    <!-- Basket Top Rim -->
+    <rect x="248" y="486" width="528" height="44" rx="22" fill="#FFF3D6" />
+    <path d="M 268 522 H 756" stroke="#E8C98E" stroke-width="6" stroke-linecap="round" />
+
+    <!-- Center Handle Clasp Ring -->
+    <circle cx="512" cy="508" r="24" fill="#FFF3D6" stroke="#D4A359" stroke-width="6" />
+    <circle cx="512" cy="508" r="10" fill="#E8C98E" />
+</svg>

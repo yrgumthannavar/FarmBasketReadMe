@@ -36,7 +36,7 @@ Screenshots below were captured from the running Android app on an emulator.
     </td>
     <td align="center" width="50%">
       <strong>App icon</strong><br>
-      <img src="assets/branding/farmbasket_icon.svg" alt="FarmBasket basket app icon" width="180">
+      <img src="docs/screenshots/farmbasket_icon.svg" alt="FarmBasket basket app icon" width="180">
     </td>
   </tr>
 </table>
